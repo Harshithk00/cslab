@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.bin
+*.pem
+plain.txt
+decrypted*.txt
+message.txt
+unshadow.txt
